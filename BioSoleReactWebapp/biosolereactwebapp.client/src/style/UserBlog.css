@@ -1,0 +1,142 @@
+.user-blog-page {
+    width: 100%;
+    min-height: 100vh;
+    padding: 60px 8%;
+    background: #f8fafc;
+}
+
+.user-blog-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+    .user-blog-header span {
+        color: #2563eb;
+        font-weight: 600;
+        letter-spacing: 2px;
+    }
+
+    .user-blog-header h1 {
+        font-size: 52px;
+        margin-top: 15px;
+        color: #0f172a;
+    }
+
+    .user-blog-header p {
+        max-width: 700px;
+        margin: 20px auto 0;
+        color: #64748b;
+        line-height: 1.9;
+    }
+
+.user-blog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(340px,1fr));
+    gap: 35px;
+}
+
+.user-blog-card {
+    background: white;
+    border-radius: 28px;
+    overflow: hidden;
+    transition: 0.4s;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+}
+
+    .user-blog-card:hover {
+        transform: translateY(-10px);
+    }
+
+.user-blog-image {
+    height: 240px;
+    overflow: hidden;
+}
+
+    .user-blog-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: 0.4s;
+    }
+
+.user-blog-card:hover img {
+    transform: scale(1.08);
+}
+
+.user-blog-content {
+    padding: 28px;
+}
+
+.user-blog-category {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #eff6ff;
+    color: #2563eb;
+    padding: 8px 16px;
+    border-radius: 50px;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.user-blog-content h2 {
+    font-size: 28px;
+    line-height: 1.4;
+    margin-bottom: 18px;
+    color: #0f172a;
+}
+
+.user-blog-content p {
+    color: #64748b;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.user-blog-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+    .user-blog-footer span {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        color: #64748b;
+    }
+
+    .user-blog-footer button {
+        border: none;
+        background: linear-gradient( 135deg, #06b6d4, #2563eb );
+        color: white;
+        padding: 12px 20px;
+        border-radius: 14px;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-weight: 600;
+    }
+
+.user-blog-loading {
+    text-align: center;
+    font-size: 22px;
+    color: #0f172a;
+}
+
+@media(max-width:768px) {
+
+    .user-blog-page {
+        padding: 30px 20px;
+    }
+
+    .user-blog-header h1 {
+        font-size: 34px;
+    }
+
+    .user-blog-content h2 {
+        font-size: 24px;
+    }
+}

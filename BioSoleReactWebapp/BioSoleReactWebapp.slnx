@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="biosolereactwebapp.client/biosolereactwebapp.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="BioSoleReactWebapp.Server/BioSoleReactWebapp.Server.csproj" />
+</Solution>
