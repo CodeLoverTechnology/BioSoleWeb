@@ -1,0 +1,245 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins',sans-serif;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+/* ================= TOPBAR ================= */
+
+.topbar {
+    width: 100%;
+    background: #0f172a;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 7%;
+    font-size: 14px;
+    flex-wrap: wrap;
+}
+
+.top-left,
+.top-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+    .top-left span {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .top-right a {
+        color: #fff;
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        background: rgba(255,255,255,0.1);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: 0.3s;
+    }
+
+        .top-right a:hover {
+            background: #16a34a;
+            transform: translateY(-3px);
+        }
+
+/* ================= NAVBAR ================= */
+
+.navbar-wrapper {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    transition: 0.4s ease;
+    background: rgba(255,255,255,0.8);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+}
+
+    .navbar-wrapper.scrolled {
+        padding: 0;
+        background: #ffffff;
+        box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+    }
+
+.navbar-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 7%;
+}
+
+/* ================= LOGO ================= */
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo-image img {
+    width: 170px;
+    object-fit: contain;
+}
+
+/* ================= MENU ================= */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 35px;
+}
+
+    .nav-links li a {
+        text-decoration: none;
+        color: #0f172a;
+        font-size: 16px;
+        font-weight: 500;
+        position: relative;
+        transition: 0.3s;
+    }
+
+        /* Hover Effect */
+
+        .nav-links li a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -6px;
+            width: 0%;
+            height: 3px;
+            background: #16a34a;
+            border-radius: 20px;
+            transition: 0.4s;
+        }
+
+        .nav-links li a:hover::after,
+        .active-link::after {
+            width: 100%;
+        }
+
+        .nav-links li a:hover,
+        .active-link {
+            color: #16a34a;
+        }
+
+/* ================= BUTTON ================= */
+
+.contact-btn {
+    text-decoration: none;
+    padding: 12px 24px;
+    background: linear-gradient(135deg,#16a34a,#22c55e);
+    color: #fff;
+    border-radius: 40px;
+    font-weight: 600;
+    transition: 0.4s;
+    box-shadow: 0 6px 15px rgba(34,197,94,0.3);
+}
+
+    .contact-btn:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 20px rgba(34,197,94,0.4);
+    }
+
+/* ================= RIGHT SIDE ================= */
+
+.right-side {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* ================= MENU BUTTON ================= */
+
+.menu-btn {
+    display: none;
+    border: none;
+    background: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: #0f172a;
+}
+
+/* ================= MOBILE ================= */
+
+.mobile-contact {
+    display: none;
+}
+
+.menu-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 998;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:991px) {
+
+    .menu-btn {
+        display: block;
+        z-index: 1001;
+    }
+
+    .desktop-btn {
+        display: none;
+    }
+
+    .nav-links {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 300px;
+        height: 100vh;
+        background: #fff;
+        flex-direction: column;
+        justify-content: center;
+        gap: 30px;
+        transition: 0.4s ease;
+        z-index: 1000;
+        box-shadow: -5px 0 25px rgba(0,0,0,0.1);
+    }
+
+        .nav-links.active {
+            right: 0;
+        }
+
+    .mobile-contact {
+        display: block;
+        margin-top: 20px;
+    }
+
+    .topbar {
+        display: none;
+    }
+
+    .logo-image img {
+        width: 140px;
+    }
+}
+
+@media(max-width:576px) {
+
+    .navbar-container {
+        padding: 14px 5%;
+    }
+
+    .nav-links {
+        width: 100%;
+    }
+}

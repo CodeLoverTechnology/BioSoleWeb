@@ -1,0 +1,136 @@
+.user-blog-details-page {
+    width: 100%;
+    min-height: 100vh;
+    padding: 40px 8%;
+    background: #f8fafc;
+}
+
+.user-blog-back-btn {
+    border: none;
+    background: #2563eb;
+    color: white;
+    padding: 14px 24px;
+    border-radius: 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.user-blog-details-image {
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+    border-radius: 30px;
+    margin-bottom: 40px;
+}
+
+    .user-blog-details-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+.user-blog-details-content {
+    background: white;
+    padding: 40px;
+    border-radius: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+}
+
+.user-blog-details-category {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #eff6ff;
+    color: #2563eb;
+    padding: 8px 18px;
+    border-radius: 50px;
+    margin-bottom: 20px;
+}
+
+.user-blog-details-content h1 {
+    font-size: 52px;
+    line-height: 1.3;
+    color: #0f172a;
+    margin-bottom: 25px;
+}
+
+.user-blog-details-date {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+.user-blog-short-description {
+    font-size: 20px;
+    line-height: 1.9;
+    color: #334155;
+    margin-bottom: 40px;
+    font-weight: 500;
+}
+
+.user-blog-video {
+    margin-bottom: 40px;
+}
+
+    .user-blog-video video {
+        border-radius: 20px;
+    }
+
+.user-blog-description p {
+    line-height: 2;
+    margin-bottom: 22px;
+    color: #475569;
+    font-size: 17px;
+}
+
+.user-blog-tags {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+    .user-blog-tags span {
+        background: #eff6ff;
+        color: #2563eb;
+        padding: 10px 18px;
+        border-radius: 50px;
+        font-size: 14px;
+    }
+
+.user-blog-details-loading {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+}
+
+@media(max-width:768px) {
+
+    .user-blog-details-page {
+        padding: 20px;
+    }
+
+    .user-blog-details-content {
+        padding: 25px;
+    }
+
+        .user-blog-details-content h1 {
+            font-size: 30px;
+        }
+
+    .user-blog-short-description {
+        font-size: 17px;
+    }
+
+    .user-blog-details-image {
+        height: 250px;
+    }
+}
